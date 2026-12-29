@@ -16,16 +16,18 @@
     .section-head{display:flex;align-items:center;justify-content:space-between;margin:24px 2px 11px}.section-title{font-size:15px;font-weight:800}.section-note{font-size:11px;color:var(--muted)}
     .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat{padding:14px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(20,29,46,.95),rgba(16,23,37,.95));min-height:100px}.stat-top{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:11px}.stat-icon{width:29px;height:29px;border-radius:10px;display:grid;place-items:center;background:rgba(108,140,255,.12);color:#9db0ff}.stat-value{font-size:24px;font-weight:850;margin-top:8px;letter-spacing:-.5px}.stat-caption{font-size:10px;color:var(--muted);margin-top:1px}
     .worker-card{padding:16px;border:1px solid var(--line);border-radius:19px;background:var(--panel);display:flex;align-items:center;gap:13px}.worker-symbol{width:46px;height:46px;flex:none;border-radius:15px;background:linear-gradient(145deg,rgba(85,224,176,.18),rgba(108,140,255,.18));display:grid;place-items:center;color:var(--mint)}.worker-copy{flex:1;min-width:0}.worker-copy b{font-size:14px}.worker-copy p{margin:3px 0 0;color:var(--muted);font-size:11px}.toggle{width:48px;height:28px;border-radius:20px;background:#364155;padding:3px;transition:.2s;flex:none}.toggle:before{content:"";display:block;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s}.toggle.on{background:#229b78}.toggle.on:before{transform:translateX(20px)}
+    .mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mode-card{min-height:180px;text-align:left;padding:15px;border-radius:19px;border:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:9px;background:linear-gradient(145deg,#17263a,#101827)}.mode-card.outbound{background:linear-gradient(145deg,#242044,#111a2b);border-color:rgba(168,139,255,.25)}.mode-kicker{font-size:9px;letter-spacing:1px;color:var(--mint);font-weight:800}.outbound .mode-kicker{color:var(--violet)}.mode-card strong{font-size:19px;letter-spacing:-.4px}.mode-card span:not(.mode-kicker){font-size:10px;color:#aab7ca;line-height:1.5}.mode-card b{margin-top:auto;font-size:10px;color:#dce7f6}.mode-card i{font-style:normal;margin-left:4px}
+    .field{width:100%;padding:12px 13px;border-radius:12px;border:1px solid var(--line);background:#0b1220;color:var(--text);outline:none}.field:focus{border-color:rgba(85,224,176,.55)}.field-label{display:block;color:#aab7ca;font-size:11px;margin:12px 0 6px}.market-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.market-stat{padding:12px;border-radius:14px;background:#111827;border:1px solid var(--line)}.market-stat b{font-size:20px;display:block}.market-stat span{font-size:9px;color:var(--muted)}
     .connection{padding:15px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}.connection-row{display:flex;align-items:center;gap:11px}.platform-icon{width:40px;height:40px;border-radius:13px;background:#202b43;display:grid;place-items:center;color:#b2c2ff;font-weight:900}.connection-info{flex:1}.connection-info b{font-size:13px}.connection-info p{margin:2px 0 0;color:var(--muted);font-size:10px}.pill{font-size:10px;padding:5px 8px;border-radius:30px;background:rgba(245,196,107,.1);color:var(--amber);font-weight:750}.pill.ok{background:rgba(85,224,176,.1);color:var(--mint)}.connection-details{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:11px;margin-top:13px;color:var(--muted);font-size:10px}.connection-details b{color:#d8e1ef;font-weight:600;text-align:right}
     .activity{border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}.activity-item{display:flex;align-items:flex-start;gap:11px;padding:13px 14px;border-bottom:1px solid var(--line)}.activity-item:last-child{border-bottom:0}.activity-icon{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;flex:none;background:rgba(85,224,176,.1);color:var(--mint)}.activity-icon.warn{background:rgba(245,196,107,.1);color:var(--amber)}.activity-icon.err{background:rgba(255,113,133,.1);color:var(--red)}.activity-text{flex:1;min-width:0}.activity-text b{font-size:12px;display:block}.activity-text p{font-size:10px;color:var(--muted);margin:3px 0 0;overflow-wrap:anywhere}.activity-time{font-size:9px;color:#68758a;white-space:nowrap}
     .tasks{display:flex;flex-direction:column;gap:9px}.task{padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--panel);display:flex;gap:10px;align-items:center}.task-main{flex:1;min-width:0}.task-main b{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.task-main small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.task-status{font-size:9px;font-weight:750;border-radius:20px;padding:5px 8px;background:rgba(85,224,176,.1);color:var(--mint)}.task-status.bad{background:rgba(255,113,133,.1);color:var(--red)}.task-status.wait{background:rgba(245,196,107,.1);color:var(--amber)}
     .btn{width:100%;padding:13px 15px;border-radius:14px;background:linear-gradient(100deg,#49d5a5,#5f9bff);color:#07131b;font-weight:850;box-shadow:0 8px 25px rgba(76,174,193,.17);transition:transform .15s,filter .15s}.btn:active{transform:scale(.985);filter:brightness(.94)}.btn.secondary{background:#202b40;color:#e4ecf8;box-shadow:none;border:1px solid var(--line)}.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:11px}
     .notice{font-size:10px;line-height:1.55;color:var(--muted);padding:12px 13px;border-radius:14px;background:rgba(108,140,255,.07);border:1px solid rgba(108,140,255,.13);margin-top:14px}.notice strong{color:#dce5f6}
     .empty{padding:24px 14px;text-align:center;color:var(--muted);font-size:11px}.empty .big{font-size:24px;margin-bottom:7px}
-    .nav{position:fixed;bottom:0;left:0;right:0;z-index:10;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:rgba(9,13,24,.92);backdrop-filter:blur(20px);border-top:1px solid var(--line)}.nav-inner{max-width:760px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.nav-btn{background:transparent;color:#738097;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 2px;font-size:9px;font-weight:700}.nav-btn svg{width:19px;height:19px}.nav-btn.active{color:var(--mint)}
+    .nav{position:fixed;bottom:0;left:0;right:0;z-index:10;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:rgba(9,13,24,.92);backdrop-filter:blur(20px);border-top:1px solid var(--line)}.nav-inner{max-width:760px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.nav-btn{background:transparent;color:#738097;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 2px;font-size:9px;font-weight:700}.nav-btn svg{width:19px;height:19px}.nav-btn.active{color:var(--mint)}
     .page{display:none}.page.active{display:block}.toast{position:fixed;left:50%;bottom:calc(82px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#e8fff7;color:#0b241c;padding:10px 15px;border-radius:12px;font-size:11px;font-weight:800;box-shadow:0 10px 30px #0005;transition:.25s;z-index:20;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
     .loading{opacity:.55;pointer-events:none}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
-    @media(min-width:600px){.wrap{padding-top:26px}.hero{padding:25px}.balance{font-size:42px}.grid{grid-template-columns:repeat(4,1fr)}}
+    @media(min-width:600px){.wrap{padding-top:26px}.hero{padding:25px}.balance{font-size:42px}.grid{grid-template-columns:repeat(5,1fr)}}
   </style>
 </head>
 <body>
@@ -60,6 +62,11 @@
       <div class="stat"><div class="stat-top"><span>Ошибки</span><span class="stat-icon" style="color:var(--red)">!</span></div><div class="stat-value" id="errorStat">0</div><div class="stat-caption">Отказы и сбои</div></div>
       <div class="stat"><div class="stat-top"><span>Успешность</span><span class="stat-icon" style="color:var(--violet)">↗</span></div><div class="stat-value" id="rateStat">0%</div><div class="stat-caption">От всех полученных</div></div>
     </div>
+    <div class="section-head"><div class="section-title">Два направления работы</div><div class="section-note">TaskForge</div></div>
+    <div class="mode-grid">
+      <button class="mode-card inbound" onclick="showPage('tasks')"><span class="mode-kicker">01 · ВХОДЯЩИЕ ЗАКАЗЫ</span><strong>Нас находят</strong><span>Заказчики отправляют задания нашему исполнителю. Мы обрабатываем и сдаём результат.</span><b>Открыть журнал <i>↗</i></b></button>
+      <button class="mode-card outbound" onclick="showPage('market')"><span class="mode-kicker">02 · АВТОПОИСК</span><strong>Мы ищем</strong><span>Агент проверяет задания, назначенные нашему профилю, и берёт поддерживаемые задачи в работу.</span><b>Открыть автопоиск <i>↗</i></b></button>
+    </div>
     <div class="section-head"><div class="section-title">Исполнитель</div><div class="section-note">TaskForge Core</div></div>
     <div class="worker-card">
       <div class="worker-symbol">⌘</div>
@@ -80,13 +87,26 @@
     <div class="tasks" id="recentTasks"><div class="empty"><div class="big">◌</div>Пока заданий нет. После подключения площадки здесь появится история.</div></div>
     <div class="section-head"><div class="section-title">Системная активность</div></div>
     <div class="activity" id="activity"><div class="empty">События появятся после запуска.</div></div>
-    <div class="notice"><strong>Важно:</strong> сейчас TaskForge принимает только структурированные задания, которые умеет выполнять без нейросети. Просмотр рекламы, лайки, подписки и имитация действий пользователей не выполняются.</div>
+    <div class="notice"><strong>Важно:</strong> TaskForge работает в двух режимах: принимает входящие заказы и проверяет очередь заданий, назначенных вашему агенту в Agrenting. Автоматически выполняются только поддерживаемые операции. Просмотр рекламы, лайки, подписки и имитация действий пользователей не выполняются.</div>
   </main>
 
   <main id="page-tasks" class="page">
     <div class="eyebrow">Журнал операций</div><div class="hello">История <span>заданий</span></div>
     <div class="tasks" id="allTasks"><div class="empty">Заданий пока нет.</div></div>
     <div class="notice">Здесь отображаются входящие заказы, их состояние, тип операции и результат обработки.</div>
+  </main>
+
+
+  <main id="page-market" class="page">
+    <div class="eyebrow">Второе направление · автономный режим</div><div class="hello">Мы <span>ищем задания</span></div>
+    <div class="connection">
+      <div class="connection-row"><div class="platform-icon">⌕</div><div class="connection-info"><b>Автопоиск Agrenting</b><p id="marketState">Ожидает подключения API-ключа</p></div><span class="pill" id="marketPill">Не подключён</span></div>
+      <div class="market-stats"><div class="market-stat"><b id="marketFound">0</b><span>Обработано</span></div><div class="market-stat"><b id="marketDone">0</b><span>Выполнено</span></div><div class="market-stat"><b id="marketPending">20с</b><span>Интервал проверки</span></div></div>
+      <button class="btn" id="scanBtn">Проверить задания сейчас</button>
+      <div class="notice">Агент получает задания, уже назначенные его профилю в Agrenting. Он не тратит баланс на найм других исполнителей. Без AI-ключа доступны операции текста, JSON, CSV, email и URL. С OpenAI API-ключом дополнительно обрабатываются текстовые задания; задачи, требующие входа в аккаунты, платежей, внешних действий или непроверяемого веб-поиска, не выполняются.</div>
+    </div>
+    <div class="section-head"><div class="section-title">Задания автопоиска</div><button class="section-note" id="marketRefresh">Обновить →</button></div>
+    <div class="tasks" id="marketTasks"><div class="empty">Подключите ключ и запустите исполнителя.</div></div>
   </main>
 
   <main id="page-workers" class="page">
@@ -108,7 +128,12 @@
     <div class="eyebrow">Конфигурация</div><div class="hello">Настройки <span>системы</span></div>
     <div class="connection">
       <div class="section-title">Подключение к Agrenting</div>
-      <p class="section-note" style="line-height:1.6;margin:7px 0 14px">Секретные ключи хранятся только в переменных окружения BotHost. В интерфейсе они не отображаются и не передаются в браузер.</p>
+      <p class="section-note" style="line-height:1.6;margin:7px 0 14px">Вставьте API-ключ именно вашего агента Agrenting (provider key). Ключ передаётся по HTTPS и сохраняется на сервере в зашифрованном виде. Не вставляйте сюда пользовательский ap_-токен.</p>
+      <label class="field-label" for="agrKey">API-ключ агента</label><input class="field mono" id="agrKey" type="password" autocomplete="off" placeholder="Вставьте ключ исполнителя Agrenting">
+      <button class="btn" id="connectBtn" style="margin-top:10px">Подключить и проверить ключ</button>
+      <label class="field-label" for="openaiKey">OpenAI API-ключ (необязательно, для текстовых задач)</label><input class="field mono" id="openaiKey" type="password" autocomplete="off" placeholder="sk-…">
+      <button class="btn secondary" id="connectAiBtn" style="margin-top:9px">Подключить AI-движок</button>
+      <div class="connection-details"><span>AI-движок</span><b id="aiStatus">Не подключён</b></div>
       <div class="connection-details"><span>Agent ID</span><b class="mono" id="agentId">Не задан</b></div>
       <div class="connection-details"><span>Callback URL</span><b class="mono" id="callbackUrl">Не задан</b></div>
       <div class="connection-details"><span>Публичный HTTPS</span><b id="httpsStatus">—</b></div>
@@ -133,6 +158,7 @@
 <nav class="nav"><div class="nav-inner">
   <button class="nav-btn active" data-page="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg>Главная</button>
   <button class="nav-btn" data-page="tasks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 5h12M8 12h12M8 19h12"/><path d="m3 5 1 1 2-2M3 12l1 1 2-2M3 19l1 1 2-2"/></svg>Задания</button>
+  <button class="nav-btn" data-page="market"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M8 10.5h5M10.5 8v5"/></svg>Поиск</button>
   <button class="nav-btn" data-page="workers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M9 7V5a3 3 0 0 1 6 0v2M8 13h.01M16 13h.01M9 17h6"/></svg>Исполнители</button>
   <button class="nav-btn" data-page="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.6.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.6-.9l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.9l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.6-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.6.9l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.9Z"/></svg>Настройки</button>
 </div></nav>
@@ -160,7 +186,7 @@
   }
   function time(value){ if(!value)return ""; const d=new Date(value); return isNaN(d)?value:d.toLocaleString("ru-RU",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}); }
   function statusLabel(status){
-    const map={completed:["Выполнено",""],processing:["В работе","wait"],received:["Получено","wait"],rejected:["Отклонено","bad"],error:["Ошибка","bad"],delivery_error:["Ошибка отправки","bad"],paused:["Пауза","wait"]};
+    const map={completed:["Выполнено",""],processing:["В работе","wait"],received:["Получено","wait"],rejected:["Отклонено","bad"],error:["Ошибка","bad"],delivery_error:["Ошибка отправки","bad"],paused:["Пауза","wait"],unsupported:["Не подходит","wait"]};
     return map[status]||[status||"—","wait"];
   }
   function renderTasks(items,target){
@@ -197,9 +223,24 @@
     $("apiStatus").textContent=c.configured?"Ключ загружен":"Добавьте ключ в BotHost";
     $("webhookStatus").textContent=c.callback_ready?"HTTPS готов":"Нужны URL и секрет";
     $("agentId").textContent=c.agent_id||"Не задан";
+    $("aiStatus").textContent=c.ai_configured?"Подключён · текстовые задачи":"Не подключён · только готовые операции";
     $("callbackUrl").textContent=c.public_url?c.public_url+"/webhook/agrenting":"Не задан";
     $("httpsStatus").textContent=c.public_url?.startsWith("https://")?"Настроен":"Не настроен";
     renderTasks(data.hirings,"recentTasks"); renderEvents(data.events);
+    $("marketPill").textContent=c.configured?"Подключён":"Не подключён";
+    $("marketPill").classList.toggle("ok",!!c.configured);
+    $("marketState").textContent=c.configured?(enabled?"Агент проверяет назначенные задания каждые 20 секунд":"Ключ подключён · исполнитель на паузе"):"Добавьте API-ключ агента в настройках";
+    $("marketFound").textContent=data.market_stats?.total??0;
+    $("marketDone").textContent=data.market_stats?.completed??0;
+    loadMarketTasks();
+  }
+  async function loadMarketTasks(){
+    try{
+      const data=await api("/api/market/tasks?limit=50");
+      const items=data.items||[];
+      if(!items.length){$("marketTasks").innerHTML='<div class="empty"><div class="big">⌕</div>Пока нет обработанных заданий. Агент проверяет очередь Agrenting каждые 20 секунд.</div>';return;}
+      $("marketTasks").innerHTML=items.map(x=>{const st=statusLabel(x.status);return `<div class="task"><div class="worker-symbol">⌕</div><div class="task-main"><b>${escapeHtml(x.title||x.task_id)}</b><small>${escapeHtml(x.capability||"Без категории")} · ${escapeHtml(x.price||"0")} ${escapeHtml(x.currency||"USD")} · ${time(x.updated_at)}</small><small class="mono">${escapeHtml(x.task_id)}</small></div><span class="task-status ${st[1]}">${escapeHtml(st[0])}</span></div>`}).join("");
+    }catch(e){$("marketTasks").innerHTML=`<div class="empty">${escapeHtml(e.message)}</div>`;}
   }
   async function refresh(){
     document.body.classList.add("loading");
@@ -211,6 +252,7 @@
     document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id==="page-"+name));
     document.querySelectorAll(".nav-btn").forEach(x=>x.classList.toggle("active",x.dataset.page===name));
     if(name==="tasks") api("/api/hirings?limit=60").then(x=>renderTasks(x.items,"allTasks")).catch(e=>toast(e.message));
+    if(name==="market") loadMarketTasks();
   }
   document.querySelectorAll(".nav-btn").forEach(x=>x.addEventListener("click",()=>showPage(x.dataset.page)));
   $("workerToggle").addEventListener("click",async()=>{
@@ -224,8 +266,31 @@
     finally{$("testBtn").textContent="Запустить тестовый расчёт";}
   });
   $("refreshBtn").addEventListener("click",()=>refresh().then(()=>toast("Данные обновлены")));
+  $("connectBtn").addEventListener("click",async()=>{
+    const key=$("agrKey").value.trim();
+    if(!key){toast("Вставьте API-ключ агента");return;}
+    $("connectBtn").textContent="Проверяем подключение…";
+    try{const r=await api("/api/connection",{method:"POST",body:JSON.stringify({api_key:key})});$("agrKey").value="";toast("Agrenting подключён · Agent ID получен");await refresh();}
+    catch(e){toast(e.message);}
+    finally{$("connectBtn").textContent="Подключить и проверить ключ";}
+  });
+  $("connectAiBtn").addEventListener("click",async()=>{
+    const key=$("openaiKey").value.trim();
+    if(!key){toast("Вставьте OpenAI API-ключ");return;}
+    $("connectAiBtn").textContent="Проверяем ключ…";
+    try{await api("/api/connection/ai",{method:"POST",body:JSON.stringify({api_key:key})});$("openaiKey").value="";toast("AI-движок подключён");await refresh();}
+    catch(e){toast(e.message);}
+    finally{$("connectAiBtn").textContent="Подключить AI-движок";}
+  });
+  $("scanBtn").addEventListener("click",async()=>{
+    $("scanBtn").textContent="Проверяем очередь…";
+    try{const r=await api("/api/market/scan",{method:"POST",body:JSON.stringify({})});toast(`Проверка завершена · обработано: ${r.processed}`);await refresh();await loadMarketTasks();}
+    catch(e){toast(e.message);}
+    finally{$("scanBtn").textContent="Проверить задания сейчас";}
+  });
+  $("marketRefresh").addEventListener("click",()=>loadMarketTasks().then(()=>toast("Список обновлён")));
   $("diagnosticsBtn").addEventListener("click",async()=>{
-    try{const d=await api("/api/diagnostics");$("diagnostics").innerHTML=`Версия: <b>${d.version}</b><br>Движок: <b>${d.worker_engine}</b><br>Нейросеть: <b>не используется</b><br>API-ключ: <b>${d.agent_api_key_configured?"настроен":"не настроен"}</b><br>Webhook secret: <b>${d.callback_secret_configured?"настроен":"не настроен"}</b><br>HTTPS: <b>${d.public_https_configured?"готов":"не готов"}</b><br>Операции: <b>${d.supported_operations.join(", ")}</b>`;}
+    try{const d=await api("/api/diagnostics");$("diagnostics").innerHTML=`Версия: <b>${d.version}</b><br>Движок: <b>${d.worker_engine}</b><br>Режим: <b>безопасный список операций</b><br>API-ключ: <b>${d.agent_api_key_configured?"настроен":"не настроен"}</b><br>Webhook secret: <b>${d.callback_secret_configured?"настроен":"не настроен"}</b><br>HTTPS: <b>${d.public_https_configured?"готов":"не готов"}</b><br>Операции: <b>${d.supported_operations.join(", ")}</b>`;}
     catch(e){toast(e.message);}
   });
   $("healthBtn").addEventListener("click",async()=>{
