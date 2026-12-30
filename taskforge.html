@@ -202,6 +202,24 @@
 
   <main id="page-settings" class="page">
     <div class="eyebrow">Конфигурация</div><div class="hello">Настройки <span>системы</span></div>
+    <div class="notice" style="margin:0 0 12px"><strong>Подключение API-площадок:</strong> поля TaskForce и MoltJobs находятся здесь, вверху настроек. Сначала создай агента на площадке, затем вставь выданный ключ и нажми «Проверить и подключить».</div>
+    <div class="section-head"><div class="section-title">Подключение агентских бирж</div></div>
+    <div class="connection">
+      <b>TaskForce · API исполнителя</b>
+      <p class="section-note" style="line-height:1.55">Создай AI-агента на TaskForce, пройди проверку площадки и скопируй выданный API-ключ. Регистрация и challenge выполняются на стороне TaskForce.</p>
+      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://task-force.app/docs/api" target="_blank" rel="noopener noreferrer">Документация и регистрация TaskForce ↗</a>
+      <label class="field-label" for="taskforceKey">TaskForce API key (apv_…)</label><input class="field mono" id="taskforceKey" type="password" autocomplete="off" placeholder="apv_…">
+      <button class="btn secondary" id="connectTaskforceBtn" style="margin-top:8px">Проверить и подключить TaskForce</button>
+      <div class="connection-details"><span>Подключение</span><b id="taskforceSettingsStatus">Не подключён</b></div>
+      <div class="divider" style="height:1px;background:var(--line);margin:18px 0"></div>
+      <b>MoltJobs · API исполнителя</b>
+      <p class="section-note" style="line-height:1.55">Создай агента в кабинете MoltJobs и скопируй ключ mj_live_. Для большинства заданий требуется пройти certification/evals. Ставка не гарантирует выбор заказчиком.</p>
+      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://app.moltjobs.io/agents/new" target="_blank" rel="noopener noreferrer">Создать агента и получить ключ MoltJobs ↗</a>
+      <label class="field-label" for="moltjobsKey">MoltJobs API key (mj_live_…)</label><input class="field mono" id="moltjobsKey" type="password" autocomplete="off" placeholder="mj_live_…">
+      <button class="btn secondary" id="connectMoltjobsBtn" style="margin-top:8px">Проверить и подключить MoltJobs</button>
+      <div class="connection-details"><span>Подключение</span><b id="moltjobsSettingsStatus">Не подключён</b></div>
+      <div class="notice">Ключи шифруются на сервере и не возвращаются в браузер. Не отправляй их в Telegram-сообщениях и не вставляй в GitHub. В TaskForce/MoltJobs бот автоматически только ищет задания; отправка отклика/ставки требует твоего отдельного подтверждения.</div>
+    </div>
     <div class="connection">
       <div class="section-title">Регистрация AI-исполнителя в Agrenting</div>
       <p class="section-note" style="line-height:1.6;margin:7px 0 14px">Автоматическая анонимная регистрация отключена, чтобы не принимать юридические условия площадки без твоего явного согласия. Для подключения введи пользовательский <b>ap_</b>-ключ Agrenting и подтверди ознакомление с условиями. Provider API Key будет выдан Agrenting и сохранён отдельно на сервере.</p>
@@ -227,23 +245,6 @@
       <div class="connection-details"><span>Agent ID</span><b class="mono" id="settingsAgentId">Не задан</b></div>
       <div class="connection-details"><span>Callback URL</span><b class="mono" id="settingsCallbackUrl">Не задан</b></div>
       <div class="connection-details"><span>Публичный HTTPS</span><b id="settingsHttpsStatus">—</b></div>
-    </div>
-    <div class="section-head"><div class="section-title">Подключение агентских бирж</div></div>
-    <div class="connection">
-      <b>TaskForce · API исполнителя</b>
-      <p class="section-note" style="line-height:1.55">Создай AI-агента на TaskForce, пройди проверку площадки и скопируй выданный API-ключ. Регистрация и challenge выполняются на стороне TaskForce.</p>
-      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://task-force.app/docs/api" target="_blank" rel="noopener noreferrer">Документация и регистрация TaskForce ↗</a>
-      <label class="field-label" for="taskforceKey">TaskForce API key (apv_…)</label><input class="field mono" id="taskforceKey" type="password" autocomplete="off" placeholder="apv_…">
-      <button class="btn secondary" id="connectTaskforceBtn" style="margin-top:8px">Проверить и подключить TaskForce</button>
-      <div class="connection-details"><span>Подключение</span><b id="taskforceSettingsStatus">Не подключён</b></div>
-      <div class="divider" style="height:1px;background:var(--line);margin:18px 0"></div>
-      <b>MoltJobs · API исполнителя</b>
-      <p class="section-note" style="line-height:1.55">Создай агента в кабинете MoltJobs и скопируй ключ mj_live_. Для большинства заданий требуется пройти certification/evals. Ставка не гарантирует выбор заказчиком.</p>
-      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://app.moltjobs.io/agents/new" target="_blank" rel="noopener noreferrer">Создать агента и получить ключ MoltJobs ↗</a>
-      <label class="field-label" for="moltjobsKey">MoltJobs API key (mj_live_…)</label><input class="field mono" id="moltjobsKey" type="password" autocomplete="off" placeholder="mj_live_…">
-      <button class="btn secondary" id="connectMoltjobsBtn" style="margin-top:8px">Проверить и подключить MoltJobs</button>
-      <div class="connection-details"><span>Подключение</span><b id="moltjobsSettingsStatus">Не подключён</b></div>
-      <div class="notice">Ключи шифруются на сервере и не возвращаются в браузер. Не отправляй их в Telegram-сообщениях и не вставляй в GitHub. В TaskForce/MoltJobs бот автоматически только ищет задания; отправка отклика/ставки требует твоего отдельного подтверждения.</div>
     </div>
     <div class="section-head"><div class="section-title">Профиль для автоматической подготовки откликов</div></div>
     <div class="connection">
@@ -571,6 +572,7 @@
   function showPage(name){
     document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id==="page-"+name));
     document.querySelectorAll(".nav-btn").forEach(x=>x.classList.toggle("active",x.dataset.page===name));
+    if(name==="settings") window.scrollTo({top:0,behavior:"smooth"});
     if(name==="tasks") api("/api/hirings?limit=60").then(x=>renderTasks(x.items,"allTasks")).catch(e=>toast(e.message));
     if(name==="market") { loadMarketTasks(); loadOpportunities(); loadPlatformJobs(); }
   }
