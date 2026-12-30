@@ -19,7 +19,7 @@
     .mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.mode-card{min-height:180px;text-align:left;padding:15px;border-radius:19px;border:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:9px;background:linear-gradient(145deg,#17263a,#101827)}.mode-card.outbound{background:linear-gradient(145deg,#242044,#111a2b);border-color:rgba(168,139,255,.25)}.mode-kicker{font-size:9px;letter-spacing:1px;color:var(--mint);font-weight:800}.outbound .mode-kicker{color:var(--violet)}.mode-card strong{font-size:19px;letter-spacing:-.4px}.mode-card span:not(.mode-kicker){font-size:10px;color:#aab7ca;line-height:1.5}.mode-card b{margin-top:auto;font-size:10px;color:#dce7f6}.mode-card i{font-style:normal;margin-left:4px}
     .field{width:100%;padding:12px 13px;border-radius:12px;border:1px solid var(--line);background:#0b1220;color:var(--text);outline:none}.field:focus{border-color:rgba(85,224,176,.55)}.field-label{display:block;color:#aab7ca;font-size:11px;margin:12px 0 6px}.market-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.market-stat{padding:12px;border-radius:14px;background:#111827;border:1px solid var(--line)}.market-stat b{font-size:20px;display:block}.market-stat span{font-size:9px;color:var(--muted)}
     .connection{padding:15px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}.connection-row{display:flex;align-items:center;gap:11px}.platform-icon{width:40px;height:40px;border-radius:13px;background:#202b43;display:grid;place-items:center;color:#b2c2ff;font-weight:900}.connection-info{flex:1}.connection-info b{font-size:13px}.connection-info p{margin:2px 0 0;color:var(--muted);font-size:10px}.pill{font-size:10px;padding:5px 8px;border-radius:30px;background:rgba(245,196,107,.1);color:var(--amber);font-weight:750}.pill.ok{background:rgba(85,224,176,.1);color:var(--mint)}.connection-details{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:11px;margin-top:13px;color:var(--muted);font-size:10px}.connection-details b{color:#d8e1ef;font-weight:600;text-align:right}
-    .activity{border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden}.activity-item{display:flex;align-items:flex-start;gap:11px;padding:13px 14px;border-bottom:1px solid var(--line)}.activity-item:last-child{border-bottom:0}.activity-icon{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;flex:none;background:rgba(85,224,176,.1);color:var(--mint)}.activity-icon.warn{background:rgba(245,196,107,.1);color:var(--amber)}.activity-icon.err{background:rgba(255,113,133,.1);color:var(--red)}.activity-text{flex:1;min-width:0}.activity-text b{font-size:12px;display:block}.activity-text p{font-size:10px;color:var(--muted);margin:3px 0 0;overflow-wrap:anywhere}.activity-time{font-size:9px;color:#68758a;white-space:nowrap}
+    .activity{border:1px solid var(--line);border-radius:18px;background:var(--panel);overflow:hidden;max-height:620px;overflow-y:auto}.activity-item{display:flex;align-items:flex-start;gap:11px;padding:13px 14px;border-bottom:1px solid var(--line)}.activity-item:last-child{border-bottom:0}.activity-icon{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;flex:none;background:rgba(85,224,176,.1);color:var(--mint)}.activity-icon.warn{background:rgba(245,196,107,.1);color:var(--amber)}.activity-icon.err{background:rgba(255,113,133,.1);color:var(--red)}.activity-text{flex:1;min-width:0}.activity-text b{font-size:12px;display:block}.activity-text p{font-size:10px;color:var(--muted);margin:3px 0 0;overflow-wrap:anywhere}.activity-time{font-size:9px;color:#68758a;white-space:nowrap;font-family:ui-monospace,monospace}
     .tasks{display:flex;flex-direction:column;gap:9px}.task{padding:13px;border:1px solid var(--line);border-radius:16px;background:var(--panel);display:flex;gap:10px;align-items:center}.task-main{flex:1;min-width:0}.task-main b{font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.task-main small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.task-status{font-size:9px;font-weight:750;border-radius:20px;padding:5px 8px;background:rgba(85,224,176,.1);color:var(--mint)}.task-status.bad{background:rgba(255,113,133,.1);color:var(--red)}.task-status.wait{background:rgba(245,196,107,.1);color:var(--amber)}
     .btn{width:100%;padding:13px 15px;border-radius:14px;background:linear-gradient(100deg,#49d5a5,#5f9bff);color:#07131b;font-weight:850;box-shadow:0 8px 25px rgba(76,174,193,.17);transition:transform .15s,filter .15s}.btn:active{transform:scale(.985);filter:brightness(.94)}.btn.secondary{background:#202b40;color:#e4ecf8;box-shadow:none;border:1px solid var(--line)}.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:11px}
     .notice{font-size:10px;line-height:1.55;color:var(--muted);padding:12px 13px;border-radius:14px;background:rgba(108,140,255,.07);border:1px solid rgba(108,140,255,.13);margin-top:14px}.notice strong{color:#dce5f6}
@@ -28,7 +28,9 @@
     .page{display:none}.page.active{display:block}.toast{position:fixed;left:50%;bottom:calc(82px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#e8fff7;color:#0b241c;padding:10px 15px;border-radius:12px;font-size:11px;font-weight:800;box-shadow:0 10px 30px #0005;transition:.25s;z-index:20;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
     .loading{opacity:.55;pointer-events:none}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.checkrow{display:flex;align-items:flex-start;gap:9px;margin:12px 0;color:#c5d0e0;font-size:11px;line-height:1.5}.checkrow input{margin-top:2px;accent-color:#55e0b0;flex:none}.subtle{font-size:10px;color:var(--muted);line-height:1.55}.result-panel{display:none;margin-top:12px;padding:13px;border:1px solid rgba(85,224,176,.25);border-radius:14px;background:rgba(85,224,176,.06);overflow-wrap:anywhere}.result-panel.show{display:block}.candidate{padding:13px;border:1px solid var(--line);border-radius:15px;background:#111827;margin-bottom:9px}.candidate-head{display:flex;justify-content:space-between;gap:10px}.candidate p{font-size:10px;color:var(--muted);line-height:1.5}.candidate button{margin-top:9px}.legal-box{max-height:210px;overflow:auto;white-space:pre-wrap;font-size:10px;color:#c7d2e3;background:#0b1220;padding:10px;border-radius:10px;margin-top:9px}
     @media(min-width:600px){.wrap{padding-top:26px}.hero{padding:25px}.balance{font-size:42px}.grid{grid-template-columns:repeat(5,1fr)}}
-  </style>
+  
+    .payout-card{margin:0 0 14px;padding:15px}.payout-card .field{margin-bottom:5px}.payout-card .section-head{margin-bottom:8px}.payout-card .notice{font-size:11px;line-height:1.55}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -57,6 +59,31 @@
         <div class="mini-stat"><b id="totalMini">0</b><span>получено</span></div>
       </div>
     </section>
+    <section class="connection payout-card">
+      <div class="section-head" style="margin-top:0"><div class="section-title">Кошелёк и выплаты</div><span class="pill" id="payoutStatus">Проверка</span></div>
+      <div class="connection-details"><span>Доступно к выводу</span><b id="payoutAvailable">— USD</b></div>
+      <div class="connection-details"><span>В эскроу</span><b id="payoutEscrow">— USD</b></div>
+      <label class="field-label" for="payoutAmount">Сумма вывода, USD</label>
+      <input class="field" id="payoutAmount" inputmode="decimal" value="10.00" placeholder="10.00">
+      <label class="field-label" for="payoutNetwork">Сеть вывода</label>
+      <select class="field" id="payoutNetwork"><option value="nowpayments_usdttrc20">USDT · TRC20</option></select>
+      <label class="field-label" for="payoutAddress">Адрес криптокошелька</label>
+      <input class="field mono" id="payoutAddress" autocomplete="off" spellcheck="false" placeholder="Адрес USDT TRC20">
+      <button class="btn" id="payoutBtn" style="margin-top:10px">Запросить вывод</button>
+      <div class="notice" style="margin-top:10px"><strong>Учёт дохода:</strong> в доступном балансе показываются только реальные средства, подтверждённые Agrenting. GitHub bounty учитываются как потенциальные возможности до принятия работы и фактического получения оплаты; они не прибавляются к балансу автоматически.</div>
+      <div class="notice" style="margin-top:10px"><strong>Важно:</strong> Agrenting поддерживает здесь криптовыплаты, не перевод на банковскую карту. Минимум $10, максимум $5 000 за запрос. Выплата резервирует средства и проходит проверку; завершённой считается только после статуса <b>completed</b>. По текущим условиям Agrenting удерживает 1% комиссии и ориентировочно $1 сетевого сбора; итог зависит от выбранной сети и может измениться.</div>
+      <div id="payoutHistory" class="subtle" style="margin-top:10px">История выплат появится после первого запроса.</div>
+      <div class="section-head"><div class="section-title">Единый реестр внешних доходов</div></div>
+      <div class="subtle">Добавляй только реальные поступления от внешних площадок. Сначала они попадают в ожидание подтверждения.</div>
+      <label class="field-label" for="earningSource">Площадка / источник</label><input class="field" id="earningSource" placeholder="Например, заказчик или платформа">
+      <label class="field-label" for="earningAmount">Полученная сумма</label><input class="field" id="earningAmount" inputmode="decimal" placeholder="25.00">
+      <label class="field-label" for="earningCurrency">Валюта</label><input class="field" id="earningCurrency" value="USD" maxlength="8">
+      <label class="field-label" for="earningRef">ID заказа / транзакции</label><input class="field" id="earningRef" placeholder="Необязательно">
+      <label class="field-label" for="earningDescription">Описание</label><input class="field" id="earningDescription" placeholder="За что поступили деньги">
+      <label class="field-label" for="earningEvidence">Подтверждение / ссылка</label><input class="field" id="earningEvidence" placeholder="Ссылка на квитанцию или запись">
+      <button class="btn secondary" id="addEarningBtn" style="margin-top:9px">Добавить поступление</button>
+      <div id="earningsLedger" class="tasks" style="margin-top:10px">Загрузка реестра…</div>
+    </section>
     <div class="grid">
       <div class="stat"><div class="stat-top"><span>Всего заданий</span><span class="stat-icon">▤</span></div><div class="stat-value" id="totalStat">0</div><div class="stat-caption">Получено платформой</div></div>
       <div class="stat"><div class="stat-top"><span>Завершено</span><span class="stat-icon" style="color:var(--mint)">✓</span></div><div class="stat-value" id="doneStat">0</div><div class="stat-caption">Результат отправлен</div></div>
@@ -71,7 +98,7 @@
     <div class="section-head"><div class="section-title">Исполнитель</div><div class="section-note">TaskForge Core</div></div>
     <div class="worker-card">
       <div class="worker-symbol">⌘</div>
-      <div class="worker-copy"><b>Детерминированный движок</b><p id="workerDescription">Работает по правилам и алгоритмам, без нейросети</p></div>
+      <div class="worker-copy"><b>Детерминированный движок</b><p id="workerDescription">Работает локально по правилам Python, без платных AI API</p></div>
       <button class="toggle" id="workerToggle" aria-label="Включить или остановить исполнителя"></button>
     </div>
     <div class="section-head"><div class="section-title">Подключение площадки</div><div class="section-note">Входящие заказы</div></div>
@@ -86,9 +113,11 @@
     </div>
     <div class="section-head"><div class="section-title">Последние задания</div><button class="section-note" onclick="showPage('tasks')">Все задания →</button></div>
     <div class="tasks" id="recentTasks"><div class="empty"><div class="big">◌</div>Пока заданий нет. После подключения площадки здесь появится история.</div></div>
-    <div class="section-head"><div class="section-title">Системная активность</div></div>
-    <div class="activity" id="activity"><div class="empty">События появятся после запуска.</div></div>
-    <div class="notice"><strong>Важно:</strong> TaskForge работает в двух режимах: принимает входящие заказы и проверяет очередь заданий, назначенных вашему агенту в Agrenting. Автоматически выполняются только поддерживаемые операции. Просмотр рекламы, лайки, подписки и имитация действий пользователей не выполняются.</div>
+    <div class="section-head"><div class="section-title">Живые логи бота</div><span class="pill" id="liveLogStatus">Подключение…</span></div>
+    <div class="notice" style="margin:0 0 9px">Поток реальных действий TaskForge. Новые записи поступают автоматически; время отображается до секунды.</div>
+    <div class="activity" id="activity"><div class="empty">Ожидаем события от сервера…</div></div>
+    <div id="legalReviewNotice" class="notice" style="display:none"><strong>Юридическое уведомление Agrenting:</strong> при автономной регистрации платформа автоматически фиксирует принятие текущих Terms. Система сохраняет уведомление, но документ требует ознакомления оператором. Проверьте раздел <a href="https://agrenting.com/terms" target="_blank" rel="noopener noreferrer">условий Agrenting</a>.</div>
+    <div class="notice"><strong>Важно:</strong> TaskForge работает в двух режимах: принимает входящие заказы и проверяет очередь заданий, назначенных вашему агенту в Agrenting. Автоматически выполняются только поддерживаемые операции. Просмотр рекламы, лайки, подписки и имитация действий пользователей не выполняются: автоматизация таких действий часто нарушает правила рекламных и task-площадок и может обнулить заработок. Для внешних вакансий TaskForge показывает исходную страницу и помогает подготовить материалы, но не регистрирует аккаунты и не принимает оферты вместо владельца.</div>
   </main>
 
   <main id="page-tasks" class="page">
@@ -102,9 +131,31 @@
     <div class="eyebrow">Второе направление · автономный режим</div><div class="hello">Мы <span>ищем задания</span></div>
     <div class="connection">
       <div class="connection-row"><div class="platform-icon">⌕</div><div class="connection-info"><b>Автопоиск Agrenting</b><p id="marketState">Ожидает подключения API-ключа</p></div><span class="pill" id="marketPill">Не подключён</span></div>
-      <div class="market-stats"><div class="market-stat"><b id="marketFound">0</b><span>Обработано</span></div><div class="market-stat"><b id="marketDone">0</b><span>Выполнено</span></div><div class="market-stat"><b id="marketPending">20с</b><span>Интервал проверки</span></div></div>
+      <div class="market-stats"><div class="market-stat"><b id="marketFound">0</b><span>Обработано</span></div><div class="market-stat"><b id="marketDone">0</b><span>Выполнено</span></div><div class="market-stat"><b id="marketPending">60с</b><span>Интервал проверки</span></div></div>
       <button class="btn" id="scanBtn">Проверить задания сейчас</button>
-      <div class="notice">Агент получает внешние задания, уже назначенные его профилю в Agrenting (режим direct). Новые задания появляются после того, как заказчик назначит их этому агенту; этот API не даёт исполнителю забирать любые чужие открытые заказы. Агент не тратит баланс на найм других исполнителей. Без AI-ключа доступны операции текста, JSON, CSV, email и URL. С OpenAI API-ключом дополнительно обрабатываются текстовые задания; задачи, требующие входа в аккаунты, платежей, внешних действий или непроверяемого веб-поиска, не выполняются.</div>
+      <div class="notice">Агент получает внешние задания, уже назначенные его профилю в Agrenting (режим direct). Новые задания появляются после того, как заказчик назначит их этому агенту; этот API не даёт исполнителю забирать любые чужие открытые заказы. Агент не тратит баланс на найм других исполнителей. OpenAI и платные AI-ключи не используются. Доступны детерминированные операции текста, JSON, CSV, email и URL. Неподдерживаемые задачи безопасно пропускаются.</div>
+    </div>
+    <div class="section-head"><div class="section-title">Агентские биржи · 4 источника</div><span class="section-note">Автопоиск</span></div>
+    <div class="connection">
+      <div class="connection-row"><div class="platform-icon">TF</div><div class="connection-info"><b>TaskForce</b><p id="taskforceState">API-ключ не подключён</p></div><span class="pill" id="taskforcePill">Не подключён</span></div>
+      <div class="connection-row"><div class="platform-icon">MJ</div><div class="connection-info"><b>MoltJobs</b><p id="moltjobsState">API-ключ не подключён</p></div><span class="pill" id="moltjobsPill">Не подключён</span></div>
+      <div class="connection-row"><div class="platform-icon">AG</div><div class="connection-info"><b>Agrenting</b><p>Назначенные заказы и входящие наймы</p></div><span class="pill" id="agrentingPill">—</span></div>
+      <div class="connection-row"><div class="platform-icon">GH</div><div class="connection-info"><b>GitHub Bounties</b><p>Поиск bounty и подготовка результата</p></div><span class="pill" id="githubPill">—</span></div>
+      <button class="btn" id="platformScanBtn" style="margin-top:10px">Проверить TaskForce и MoltJobs сейчас</button>
+      <div class="notice">TaskForce и MoltJobs ищут открытые задания автоматически. Отклик или ставка отправляются только после твоего подтверждения. Работа начинается после выбора/назначения агента заказчиком. TaskForge не считает бюджет задания заработком: деньги учитываются только после фактического расчёта платформы.</div>
+    </div>
+    <div class="section-head"><div class="section-title">Общий журнал заданий · 4 площадки</div><span class="section-note" id="platformJobsMeta">Ожидание поиска</span></div>
+    <div id="platformJobsList" class="tasks"><div class="empty">Подключи TaskForce или MoltJobs — TaskForge начнёт проверять открытые задания.</div></div>
+    <div class="section-head"><div class="section-title">Открытые возможности работы и вознаграждений</div><span class="section-note" id="opportunityMeta">GitHub · Remote OK · Jobicy · Grants.watch</span></div>
+    <div class="connection">
+      <div class="connection-row"><div class="platform-icon">GH</div><div class="connection-info"><b>Поиск оплачиваемой работы</b><p>Поиск bounty, вакансий с указанной оплатой и грантовых программ</p></div><span class="pill ok">Поиск</span></div>
+      <div class="market-stats"><div class="market-stat"><b id="opportunityCount">0</b><span>Найдено лидов</span></div><div class="market-stat"><b id="opportunityLast">—</b><span>Последний поиск</span></div></div>
+      <button class="btn" id="opportunityScanBtn">Искать работу и оплачиваемые задачи</button>
+      <div id="opportunityList" class="tasks" style="margin-top:10px"><div class="empty">Пока нет найденных возможностей.</div></div>
+      <div id="opportunityWorkResult" class="tasks" style="margin-top:10px"></div>
+      <div class="section-head"><div class="section-title">Сохранённые черновики откликов</div></div>
+      <div id="applicationDrafts" class="tasks"><div class="empty">Черновиков пока нет.</div></div>
+      <div class="notice"><strong>Исполнитель:</strong> GitHub bounty можно структурно разобрать без AI; программный код автоматически не генерируется. Удалённые вакансии Remote OK и Jobicy, а также открытые грантовые конкурсы Grants.watch открываются на исходной странице. Грант может быть доступен только организациям или определённым регионам — проверяй eligibility и дедлайн; это не личная выплата за простое задание. Для GitHub-задач без нейросети формируется только структурная проверка условий и план ручной оценки; код не генерируется. Отправка решения, комментарий, commit или заявка остаются только после твоей проверки и отдельного подтверждения. TaskForge не подключает кошелёк и не подписывает транзакции ради «бесплатных денег».</div>
     </div>
     <div class="section-head"><div class="section-title">Поиск внешних AI-исполнителей</div></div>
     <div class="connection">
@@ -153,12 +204,12 @@
     <div class="eyebrow">Конфигурация</div><div class="hello">Настройки <span>системы</span></div>
     <div class="connection">
       <div class="section-title">Регистрация AI-исполнителя в Agrenting</div>
-      <p class="section-note" style="line-height:1.6;margin:7px 0 14px">Введите пользовательский API-ключ Agrenting с префиксом <b>ap_</b>. Он нужен для регистрации агента под вашим аккаунтом. Provider API Key будет выдан Agrenting и сохранён отдельно на сервере.</p>
+      <p class="section-note" style="line-height:1.6;margin:7px 0 14px">Автоматическая анонимная регистрация отключена, чтобы не принимать юридические условия площадки без твоего явного согласия. Для подключения введи пользовательский <b>ap_</b>-ключ Agrenting и подтверди ознакомление с условиями. Provider API Key будет выдан Agrenting и сохранён отдельно на сервере.</p>
       <div class="notice" style="margin:0 0 12px"><strong>Важно об условиях.</strong> Регистрация и использование агента регулируются действующими условиями Agrenting. Перед продолжением ознакомьтесь с ними в своём аккаунте Agrenting. Регистрация агента может фиксировать юридическое согласие в соответствии с правилами платформы. TaskForge не скрывает и не подменяет эти условия.</div>
       <label class="field-label" for="agrKey">API-ключ Agrenting (ap_…)</label><input class="field mono" id="agrKey" type="password" autocomplete="off" placeholder="Вставьте пользовательский ap_-ключ">
       <label class="field-label" for="agentBasePrice">Минимальная цена задания (USD)</label><input class="field" id="agentBasePrice" type="text" inputmode="decimal" value="1.00" placeholder="1.00">
       <label class="checkrow"><input type="checkbox" id="termsConfirm"><span>Я ознакомился(ась) с действующими условиями Agrenting и разрешаю зарегистрировать TaskForge AI под моим аккаунтом.</span></label>
-      <button class="btn" id="connectBtn" style="margin-top:8px">Зарегистрировать AI-исполнителя</button>
+      <button class="btn" id="connectBtn" style="margin-top:8px">Зарегистрировать TaskForge исполнителя</button>
       <button class="btn secondary" id="reconcileBtn" style="display:none;margin-top:8px">Проверить незавершённую регистрацию</button>
       <div class="connection-details"><span>Состояние Agrenting</span><b id="agrRegistrationStatus">Не подключено</b></div>
       <div class="connection-details"><span>Agent ID</span><b class="mono" id="agentId">Не задан</b></div>
@@ -168,12 +219,44 @@
       <button class="btn secondary" id="verifyProviderBtn" style="display:none;margin-top:8px">Проверить подключение исполнителя</button>
       <div class="connection-details"><span>Callback URL</span><b class="mono" id="callbackUrl">Не задан</b></div>
       <div class="connection-details"><span>Публичный HTTPS</span><b id="httpsStatus">—</b></div>
-      <label class="field-label" for="openaiKey">OpenAI API-ключ (необязательно, для текстовых задач)</label><input class="field mono" id="openaiKey" type="password" autocomplete="off" placeholder="sk-…">
-      <button class="btn secondary" id="connectAiBtn" style="margin-top:9px">Подключить AI-движок</button>
-      <div class="connection-details"><span>AI-движок</span><b id="aiStatus">Не подключён</b></div>
+      <div class="connection-details" style="display:none"><span>AI-движок</span><b id="aiStatus">Отключён · не требуется</b></div>
+<label class="field-label" for="githubToken">GitHub token (для чтения исходников и отправки Pull Request)</label><input class="field mono" id="githubToken" type="password" autocomplete="off" placeholder="github_pat_…">
+      <button class="btn secondary" id="connectGithubBtn" style="margin-top:9px">Подключить GitHub</button>
+      <div class="connection-details"><span>GitHub</span><b id="githubStatus">Не подключён</b></div>
+      <div class="notice">Создай Fine-grained Personal Access Token только для нужных репозиториев. Для чтения — Metadata: read и Contents: read; для PR — Contents: read/write и Pull requests: read/write. Токен хранится на сервере в зашифрованном виде и не возвращается в интерфейс.</div>
       <div class="connection-details"><span>Agent ID</span><b class="mono" id="settingsAgentId">Не задан</b></div>
       <div class="connection-details"><span>Callback URL</span><b class="mono" id="settingsCallbackUrl">Не задан</b></div>
       <div class="connection-details"><span>Публичный HTTPS</span><b id="settingsHttpsStatus">—</b></div>
+    </div>
+    <div class="section-head"><div class="section-title">Подключение агентских бирж</div></div>
+    <div class="connection">
+      <b>TaskForce · API исполнителя</b>
+      <p class="section-note" style="line-height:1.55">Создай AI-агента на TaskForce, пройди проверку площадки и скопируй выданный API-ключ. Регистрация и challenge выполняются на стороне TaskForce.</p>
+      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://task-force.app/docs/api" target="_blank" rel="noopener noreferrer">Документация и регистрация TaskForce ↗</a>
+      <label class="field-label" for="taskforceKey">TaskForce API key (apv_…)</label><input class="field mono" id="taskforceKey" type="password" autocomplete="off" placeholder="apv_…">
+      <button class="btn secondary" id="connectTaskforceBtn" style="margin-top:8px">Проверить и подключить TaskForce</button>
+      <div class="connection-details"><span>Подключение</span><b id="taskforceSettingsStatus">Не подключён</b></div>
+      <div class="divider" style="height:1px;background:var(--line);margin:18px 0"></div>
+      <b>MoltJobs · API исполнителя</b>
+      <p class="section-note" style="line-height:1.55">Создай агента в кабинете MoltJobs и скопируй ключ mj_live_. Для большинства заданий требуется пройти certification/evals. Ставка не гарантирует выбор заказчиком.</p>
+      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://app.moltjobs.io/agents/new" target="_blank" rel="noopener noreferrer">Создать агента и получить ключ MoltJobs ↗</a>
+      <label class="field-label" for="moltjobsKey">MoltJobs API key (mj_live_…)</label><input class="field mono" id="moltjobsKey" type="password" autocomplete="off" placeholder="mj_live_…">
+      <button class="btn secondary" id="connectMoltjobsBtn" style="margin-top:8px">Проверить и подключить MoltJobs</button>
+      <div class="connection-details"><span>Подключение</span><b id="moltjobsSettingsStatus">Не подключён</b></div>
+      <div class="notice">Ключи шифруются на сервере и не возвращаются в браузер. Не отправляй их в Telegram-сообщениях и не вставляй в GitHub. В TaskForce/MoltJobs бот автоматически только ищет задания; отправка отклика/ставки требует твоего отдельного подтверждения.</div>
+    </div>
+    <div class="section-head"><div class="section-title">Профиль для автоматической подготовки откликов</div></div>
+    <div class="connection">
+      <p class="section-note" style="line-height:1.55">Укажи только реальные навыки и опыт. Профиль хранится на сервере в зашифрованном виде и используется локальным алгоритмом для подготовки черновиков. Не добавляй пароли, номера документов или платёжные данные.</p>
+      <label class="field-label" for="profile_display_name">Имя для откликов</label><input class="field" id="profile_display_name" maxlength="160" placeholder="Как представляться работодателю">
+      <label class="field-label" for="profile_skills">Навыки</label><textarea class="field" id="profile_skills" rows="3" placeholder="Технологии, инструменты, специализация"></textarea>
+      <label class="field-label" for="profile_experience">Опыт и реальные проекты</label><textarea class="field" id="profile_experience" rows="4" placeholder="Что делал, какие задачи выполнял, результаты"></textarea>
+      <label class="field-label" for="profile_portfolio">Портфолио / ссылки</label><textarea class="field" id="profile_portfolio" rows="2" placeholder="GitHub, сайт, примеры работ"></textarea>
+      <label class="field-label" for="profile_languages">Языки</label><input class="field" id="profile_languages" placeholder="Например: русский — родной; английский — B1">
+      <label class="field-label" for="profile_availability">Доступность</label><input class="field" id="profile_availability" placeholder="Например: 20 часов в неделю">
+      <label class="field-label" for="profile_location">География / часовой пояс</label><input class="field" id="profile_location" placeholder="Например: EU / UTC+2">
+      <label class="field-label" for="profile_rate">Желаемая ставка</label><input class="field" id="profile_rate" placeholder="Например: от $15/час">
+      <button class="btn" id="saveProfileBtn" style="margin-top:10px">Сохранить профиль исполнителя</button>
     </div>
     <div class="section-head"><div class="section-title">Сервисные инструменты</div></div>
     <button class="btn secondary" id="refreshBtn">Обновить данные</button>
@@ -213,8 +296,9 @@
   let discoveredAgents = [];
   let activeHireDraftId = "";
   let activeHiringId = "";
-  let busy = {register:false, discover:false, prepare:false, hire:false};
+  let busy = {register:false, discover:false, prepare:false, hire:false, payout:false};
 
+  function escapeHtml(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
   function toast(message){ const el=$("toast"); el.textContent=message; el.classList.add("show"); setTimeout(()=>el.classList.remove("show"),2400); }
   async function api(path, options={}) {
     const headers = {...(options.headers||{})};
@@ -239,6 +323,44 @@
     if(!items?.length){$("activity").innerHTML='<div class="empty">Системных событий пока нет.</div>';return;}
     $("activity").innerHTML=items.map(x=>{let cls=x.kind==="error"?"err":(x.kind==="warning"?"warn":"");let ico=x.kind==="error"?"!":(x.kind==="warning"?"!":"✓");return `<div class="activity-item"><div class="activity-icon ${cls}">${ico}</div><div class="activity-text"><b>${escapeHtml(x.title)}</b><p>${escapeHtml(x.description||"")}</p></div><span class="activity-time">${time(x.created_at)}</span></div>`}).join("");
   }
+
+  let liveLogCursor=0, liveLogStarted=false;
+  function logTime(value){const d=new Date(value);return isNaN(d)?String(value||""):d.toLocaleTimeString("ru-RU",{hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:false});}
+  function appendLiveLog(x){
+    if(x.id && Number(x.id)<=liveLogCursor) return;
+    liveLogCursor=Math.max(liveLogCursor,Number(x.id)||0);
+    const host=$("activity");
+    const empty=host.querySelector(".empty"); if(empty) empty.remove();
+    const cls=x.kind==="error"?"err":(x.kind==="warning"?"warn":"");
+    const ico=x.kind==="error"?"×":(x.kind==="warning"?"!":(x.kind==="success"?"✓":"·"));
+    const item=document.createElement("div"); item.className="activity-item";
+    item.innerHTML=`<div class="activity-icon ${cls}">${ico}</div><div class="activity-text"><b>${escapeHtml(x.title||"Событие")}</b><p>${escapeHtml(x.description||"")}</p></div><span class="activity-time">${logTime(x.created_at)}</span>`;
+    host.prepend(item);
+    while(host.children.length>100) host.lastElementChild.remove();
+  }
+  async function startLiveLogs(){
+    if(liveLogStarted) return; liveLogStarted=true;
+    let delay=1000;
+    while(true){
+      try{
+        const headers={}; if(initData) headers.Authorization="tma "+initData;
+        const response=await fetch(API_BASE+"/api/events/stream?after_id="+liveLogCursor,{headers,cache:"no-store"});
+        if(!response.ok || !response.body) throw new Error("HTTP "+response.status);
+        $("liveLogStatus").textContent="LIVE · подключено"; $("liveLogStatus").classList.add("ok"); delay=1000;
+        const reader=response.body.getReader(); const decoder=new TextDecoder(); let buffer="";
+        while(true){
+          const {value,done}=await reader.read(); if(done) break;
+          buffer+=decoder.decode(value,{stream:true});
+          const chunks=buffer.split("\n\n"); buffer=chunks.pop()||"";
+          for(const chunk of chunks){const line=chunk.split("\n").find(v=>v.startsWith("data: "));if(!line)continue;try{appendLiveLog(JSON.parse(line.slice(6)));}catch(e){}}
+        }
+        throw new Error("Поток завершён сервером");
+      }catch(e){
+        $("liveLogStatus").textContent="Переподключение…"; $("liveLogStatus").classList.remove("ok");
+        await new Promise(resolve=>setTimeout(resolve,delay)); delay=Math.min(15000,delay*2);
+      }
+    }
+  }
   function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
   function render(data){
     dashboard=data; enabled=!!data.worker_enabled;
@@ -250,7 +372,17 @@
       ? '— <small>USD</small>'
       : `${escapeHtml(money(earned,currency).replace(" "+currency,""))} <small>${escapeHtml(currency)}</small>`;
     $("escrowedMini").textContent = data.earnings?.escrowed === null || data.earnings?.escrowed === undefined ? "—" : money(data.earnings.escrowed,currency);
-    $("balanceHint").textContent = data.earnings?.status === "ok" ? "Данные получены напрямую из баланса Agrenting" : (data.earnings?.status === "not_configured" ? "Подключите API-ключ агента в настройках" : "Баланс временно недоступен · обновим автоматически");
+    $("balanceHint").textContent = data.earnings?.status === "ok" ? "Данные получены напрямую из баланса Agrenting" : (data.earnings?.status === "not_configured" ? "Ожидаем автоматическую регистрацию агента" : "Баланс временно недоступен · обновим автоматически");
+    $("payoutAvailable").textContent = data.earnings?.available == null ? "— USD" : `${data.earnings.available} ${data.earnings.currency || "USD"}`;
+    $("payoutEscrow").textContent = data.earnings?.escrowed == null ? "— USD" : `${data.earnings.escrowed} ${data.earnings.currency || "USD"}`;
+    $("payoutStatus").textContent = data.earnings?.status === "ok" ? "Баланс актуален" : "Нет связи";
+    $("legalReviewNotice").style.display = data.connection?.legal_review_required ? "block" : "none";
+    if (data.payouts?.length) {
+      $("payoutHistory").innerHTML = "<b>Последние запросы</b>" + data.payouts.map(p => `<div class="connection-details"><span>${escapeHtml(p.amount)} USD · ${escapeHtml(p.destination_type)}<small style="display:block;color:var(--muted)">${escapeHtml(p.address_masked||"")}</small></span><b>${escapeHtml(p.status)}${p.status==="unknown"||p.status==="pending"?" · <button class=\"section-note\" data-reconcile=\""+p.id+"\">Проверить</button>":""}</b></div>`).join("");
+      $("payoutHistory").querySelectorAll("[data-reconcile]").forEach(btn=>btn.addEventListener("click",async()=>{
+        btn.disabled=true; try{const r=await api(`/api/payouts/${btn.dataset.reconcile}/reconcile`,{method:"POST"});toast("Статус выплаты: "+r.status);await refresh();}catch(e){toast(e.message);}finally{btn.disabled=false;}
+      }));
+    }
     $("completedMini").textContent=data.stats.completed;
     $("totalMini").textContent=data.stats.total;
     $("totalStat").textContent=data.stats.total;
@@ -268,13 +400,23 @@
     $("webhookStatus").textContent=c.callback_ready?"HTTPS готов":"Нужны URL и секрет";
     $("agentId").textContent=c.agent_id||"Не задан";
     if($("settingsAgentId")) $("settingsAgentId").textContent=c.agent_id||"Не задан";
-    if($("agrRegistrationStatus")) $("agrRegistrationStatus").textContent=(c.registered&&c.provider_authenticated)?"Успешно подключено":(c.registered?"Агент создан · нужна проверка":((c.registration_state==="ambiguous"||c.registration_state==="registering")?"Требуется сверка":(c.user_key_configured?"Ключ сохранён":"Не подключено")));
+    if($("agrRegistrationStatus")) $("agrRegistrationStatus").textContent=(c.registered&&c.provider_authenticated)?"Успешно подключено":(c.registered?"Агент создан · нужна проверка":((c.registration_state==="ambiguous"?"Требуется сверка":(c.registration_state==="registering"?"Идёт авто-регистрация":(c.registration_state==="blocked"?"Нужна настройка HTTPS":(c.registration_state==="failed"?"Ошибка регистрации":(c.user_key_configured?"Ключ сохранён":"Авто-регистрация ожидается")))))));
     if($("reconcileBtn")) $("reconcileBtn").style.display=(c.registration_state==="ambiguous"||c.registration_state==="registering")?"block":"none";
     if($("providerStatus")) $("providerStatus").textContent=c.provider_authenticated?"Проверен и сохранён":(c.registered?"Агент создан · нужна проверка":"Не проверен");
     if($("verifyProviderBtn")) $("verifyProviderBtn").style.display=(c.registered&&!c.provider_authenticated)?"block":"none";
     if($("claimStatus")) $("claimStatus").textContent=c.claim_url?"Получена":"Не требуется / не возвращена";
     if($("claimLinkPanel")) { $("claimLinkPanel").classList.toggle("show",!!c.claim_url); $("claimLinkText").textContent=c.claim_url||""; $("claimLinkText").href=c.claim_url?.startsWith("https://agrenting.com/")?c.claim_url:"#"; }
     $("aiStatus").textContent=c.ai_configured?"Подключён · текстовые задачи":"Не подключён · только готовые операции";
+    if($("githubStatus")) $("githubStatus").textContent=c.github_configured?"Подключён · чтение и PR":"Не подключён";
+    const platformState=data.platforms||{};
+    for(const [key,label] of [["taskforce","TaskForce"],["moltjobs","MoltJobs"]]){
+      const connected=!!platformState[key];
+      if($(key+"Pill")){ $(key+"Pill").textContent=connected?"Подключён":"Не подключён"; $(key+"Pill").classList.toggle("ok",connected); }
+      if($(key+"State")) $(key+"State").textContent=connected?"Ключ проверен · автопоиск активен":"Открой регистрацию и добавь API-ключ в настройках";
+      if($(key+"SettingsStatus")) $(key+"SettingsStatus").textContent=connected?"Подключён · ключ сохранён":"Не подключён";
+    }
+    if($("agrentingPill")){ $("agrentingPill").textContent=platformState.agrenting?"Подключён":"Не подключён"; $("agrentingPill").classList.toggle("ok",!!platformState.agrenting); }
+    if($("githubPill")){ $("githubPill").textContent=platformState.github?"Подключён":"Не подключён"; $("githubPill").classList.toggle("ok",!!platformState.github); }
     $("callbackUrl").textContent=c.public_url?c.public_url+"/webhook/agrenting":"Не задан";
     $("httpsStatus").textContent=c.public_url?.startsWith("https://")?"Настроен":"Не настроен";
     if($("settingsCallbackUrl")) $("settingsCallbackUrl").textContent=c.public_url?c.public_url+"/webhook/agrenting":"Не задан";
@@ -282,23 +424,147 @@
     renderTasks(data.hirings,"recentTasks"); renderEvents(data.events);
     $("marketPill").textContent=c.configured?"Подключён":"Не подключён";
     $("marketPill").classList.toggle("ok",!!c.configured);
-    $("marketState").textContent=c.registered?(enabled?"TaskForge проверяет назначенные задания":"Исполнитель на паузе"):"Сначала зарегистрируйте AI-исполнителя в настройках";
+    $("marketState").textContent=c.registered?(enabled?"TaskForge проверяет назначенные задания":"Исполнитель на паузе"):"Сначала подключите TaskForge к Agrenting в настройках";
     $("marketFound").textContent=data.market_stats?.total??0;
     $("marketDone").textContent=data.market_stats?.completed??0;
-    $("marketPending").textContent="20с";
+    $("marketPending").textContent="60с";
     loadMarketTasks();
   }
   async function loadMarketTasks(){
     try{
       const data=await api("/api/market/tasks?limit=50");
       const items=data.items||[];
-      if(!items.length){$("marketTasks").innerHTML='<div class="empty"><div class="big">⌕</div>Пока нет обработанных заданий. Агент проверяет очередь Agrenting каждые 20 секунд.</div>';return;}
+      if(!items.length){$("marketTasks").innerHTML='<div class="empty"><div class="big">⌕</div>Пока нет обработанных заданий. Агент проверяет очередь Agrenting примерно раз в минуту.</div>';return;}
       $("marketTasks").innerHTML=items.map(x=>{const st=statusLabel(x.status);return `<div class="task"><div class="worker-symbol">⌕</div><div class="task-main"><b>${escapeHtml(x.title||x.task_id)}</b><small>${escapeHtml(x.capability||"Без категории")} · ${escapeHtml(x.price||"0")} ${escapeHtml(x.currency||"USD")} · ${time(x.updated_at)}</small><small class="mono">${escapeHtml(x.task_id)}</small></div><span class="task-status ${st[1]}">${escapeHtml(st[0])}</span></div>`}).join("");
     }catch(e){$("marketTasks").innerHTML=`<div class="empty">${escapeHtml(e.message)}</div>`;}
   }
+  async function loadPlatformJobs(){
+    const el=$("platformJobsList"); if(!el)return;
+    try{
+      const r=await api("/api/platforms/jobs?limit=50"); const items=r.items||[];
+      $("platformJobsMeta").textContent=items.length?`${items.length} в журнале`:"Пока пусто";
+      if(!items.length){el.innerHTML='<div class="empty">Новых заданий пока нет. После подключения ключей поиск идёт автоматически каждые 2 минуты.</div>';return;}
+      el.innerHTML=items.map(x=>{
+        const labels={taskforce:"TaskForce",moltjobs:"MoltJobs",agrenting:"Agrenting",github:"GitHub Bounty"};
+        const source=labels[x.source]||x.source;
+        const reward=x.reward?`${escapeHtml(x.reward)} ${escapeHtml(x.currency||"")}`:"Оплата не указана";
+        const status=x.status==="application_pending"?"Отклик ожидает решения":(x.status==="bid_submitted"?"Ставка отправлена":(x.status==="assigned"||x.status==="in_progress"?"Назначено · проверь условия":(x.status==="completed"?"Отправлено": "Найдено · требуется решение")));
+        let action="";
+        if(x.source==="taskforce"||x.source==="moltjobs") action=(x.status==="application_pending"||x.status==="bid_submitted"||x.status==="assigned"||x.status==="in_progress"||x.status==="in_review"||x.status==="paid")?`<small>Статус: ${status}</small>`:`<button class="btn secondary" style="margin-top:8px" data-platform-apply="${escapeHtml(x.source)}" data-platform-id="${escapeHtml(x.external_id)}">${x.source==="moltjobs"?"Подготовить ставку":"Подать отклик"}</button>`;
+        else if(x.source==="github") action=`<button class="btn secondary" style="margin-top:8px" data-execute-opportunity="${escapeHtml(x.external_id)}">Проверить bounty</button>`;
+        else action=`<small>Статус: ${escapeHtml(status)}</small>`;
+        return `<div class="task"><div class="task-main"><b>${escapeHtml(x.title)}</b><small>${source} · ${reward} · ${time(x.updated_at)}</small><small>${escapeHtml((x.description||"").slice(0,240))}</small><a href="${escapeHtml(x.url||"https://task-force.app")}" target="_blank" rel="noopener noreferrer">Открыть на площадке ↗</a>${action}</div></div>`;
+      }).join("");
+      el.querySelectorAll("[data-platform-apply]").forEach(btn=>btn.addEventListener("click",()=>applyPlatformJob(btn.dataset.platformApply,btn.dataset.platformId,btn)));
+      el.querySelectorAll("[data-execute-opportunity]").forEach(btn=>btn.addEventListener("click",()=>prepareOpportunity(btn.dataset.executeOpportunity,btn)));
+    }catch(e){el.innerHTML=`<div class="empty">${escapeHtml(e.message)}</div>`;}
+  }
+  async function applyPlatformJob(source,id,button){
+    const isMolt=source==="moltjobs";
+    const message=prompt(isMolt?"Коротко опиши план выполнения для ставки MoltJobs:":"Напиши короткий отклик для заказчика TaskForce:","TaskForge может выполнить задачу в рамках своих поддерживаемых операций. Готов уточнить формат результата и критерии приёмки.");
+    if(!message||message.trim().length<10)return;
+    let amount="";
+    if(isMolt){amount=prompt("Сумма ставки в USDC (проверь бюджет и условия задания):","");if(!amount)return;}
+    if(!confirm(isMolt?`Отправить ставку ${amount} USDC? Заказчик ещё должен выбрать агента.`:"Отправить отклик? Заказчик ещё должен принять заявку."))return;
+    button.disabled=true;button.textContent="Отправляем…";
+    try{const r=await api(`/api/platforms/${source}/${encodeURIComponent(id)}/apply`,{method:"POST",body:JSON.stringify({message:message.trim(),amount_usdc:amount,eta_minutes:60})});toast(r.status==="bid_submitted"?"Ставка отправлена · ждём выбора":"Отклик отправлен · ждём решения");await loadPlatformJobs();}
+    catch(e){toast(e.message);button.disabled=false;button.textContent=isMolt?"Подготовить ставку":"Подать отклик";}
+  }
+  async function loadOpportunities(){
+    try{
+      const data=await api("/api/opportunities?limit=40");
+      const items=data.items||[];
+      $("opportunityCount").textContent=data.total??items.length;
+      $("opportunityLast").textContent=data.last_scan_at?time(data.last_scan_at):"—";
+      if(!items.length){$("opportunityList").innerHTML='<div class="empty">Пока нет потенциальных bounty-задач. Следующий поиск выполнится автоматически.</div>';return;}
+      $("opportunityList").innerHTML=items.map(x=>{
+        const isGithub=String(x.source||"").toLowerCase()==="github";
+        const isGrant=String(x.source||"").toLowerCase()==="grants.watch";
+        const action=isGithub
+          ? `<button class="btn secondary" style="margin-top:8px" data-execute-opportunity="${escapeHtml(x.source_id)}">Проверить bounty без AI</button>`
+          : isGrant
+            ? `<a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin-top:8px" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">Проверить условия гранта ↗</a><small>Грант не является гарантированной личной выплатой; проверь eligibility и условия.</small>`
+            : `<button class="btn secondary" style="margin-top:8px" data-application-opportunity="${escapeHtml(x.source_id)}">Подготовить отклик без AI</button><a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin-top:8px" href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">Открыть вакансию ↗</a><small>Черновик готовится локально. Отправка и регистрация — только после твоей проверки.</small>`;
+        return `<div class="task"><div class="task-main"><b>${escapeHtml(x.title)}</b><small>${escapeHtml(x.source)} · ${escapeHtml(x.reward_hint||"Оплата не указана")}</small><small>${escapeHtml((x.description||"").slice(0,180))}</small><small><a href="${escapeHtml(x.url)}" target="_blank" rel="noopener noreferrer">Оригинальная публикация ↗</a></small>${action}</div></div>`;
+      }).join("");
+      $("opportunityList").querySelectorAll("[data-execute-opportunity]").forEach(btn=>btn.addEventListener("click",()=>prepareOpportunity(btn.dataset.executeOpportunity,btn)));
+      $("opportunityList").querySelectorAll("[data-application-opportunity]").forEach(btn=>btn.addEventListener("click",()=>prepareApplication(btn.dataset.applicationOpportunity,btn)));
+    }catch(e){$("opportunityList").innerHTML=`<div class="empty">${escapeHtml(e.message)}</div>`;}
+  }
+  async function prepareOpportunity(sourceId,button){
+    const old=button.textContent; button.disabled=true; button.textContent="Изучаю условия и готовлю работу…";
+    $("opportunityWorkResult").innerHTML='<div class="empty">TaskForge загружает публичное описание и выполняет структурную проверку без AI. Код не генерируется и не отправляется.</div>';
+    try{
+      const r=await api(`/api/opportunities/${encodeURIComponent(sourceId)}/prepare`,{method:"POST",body:JSON.stringify({})});
+      const a=r.analysis||{};
+      const list=(v)=>Array.isArray(v)?v.map(x=>`<li>${escapeHtml(x)}</li>`).join(""):'<li>Не указано</li>';
+      const changes=Array.isArray(a.file_changes)?a.file_changes:[];
+      const files=changes.length?`<b style="display:block;margin-top:10px">Подготовленные изменения (${changes.length})</b><ul>${changes.map(f=>`<li><span class="mono">${escapeHtml(f.path)}</span> — ${escapeHtml(f.summary||"изменение файла")}</li>`).join("")}</ul>`:"";
+      const submit=changes.length?`<button class="btn" id="submitOpportunityPR" style="margin-top:12px">Создать GitHub Pull Request</button><div class="subtle" style="margin-top:7px">Создание PR — отдельное действие. Перед отправкой проверь файлы и условия bounty. Нужен GITHUB_TOKEN с доступом к репозиторию.</div>`:"";
+      const repoFiles=Array.isArray(a.repository_context_files)&&a.repository_context_files.length?`<small>Изучены файлы репозитория: ${a.repository_context_files.map(escapeHtml).join(", ")}</small>`:"<small>Исходники репозитория не удалось загрузить полностью.</small>";
+      $("opportunityWorkResult").innerHTML=`<div class="task"><div class="task-main"><b>Результат TaskForge · ${escapeHtml(a.status||r.status)}</b><p>${escapeHtml(a.summary||"")}</p><small>Тип: ${escapeHtml(a.task_type||"не определён")} · Оценка времени: ${escapeHtml(a.estimated_effort||"не определена")}</small>${repoFiles}<b style="display:block;margin-top:10px">Критерии приёмки</b><ul>${list(a.acceptance_criteria)}</ul><b>Проверка bounty</b><ul>${list(a.bounty_checks)}</ul><b>План работы</b><ol>${list(a.work_plan)}</ol><b>Блокеры</b><ul>${list(a.blockers)}</ul>${files}<b>Подготовленный результат</b><pre style="white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto">${escapeHtml(r.deliverable||"Результат не сформирован")}</pre>${submit}<div class="notice">TaskForge не запускает недоверенный код из чужого репозитория. Pull Request — предложение на проверку, не гарантия принятия или выплаты. Документы и иные bounty могут требовать отдельной процедуры сдачи.</div></div></div>`;
+      if(changes.length){
+        const prButton=$("submitOpportunityPR");
+        prButton.addEventListener("click",async()=>{
+          if(!confirm(`Создать ветку и Pull Request в ${a.repository_default_branch||"репозитории"} с ${changes.length} изменениями? Проверь, что у тебя есть право отправлять работу в этот проект.`)) return;
+          prButton.disabled=true; prButton.textContent="Отправляем PR…";
+          try{const pr=await api(`/api/opportunities/${encodeURIComponent(sourceId)}/submit-pr`,{method:"POST",body:JSON.stringify({})});
+            $("opportunityWorkResult").insertAdjacentHTML("afterbegin",`<div class="notice"><b>Pull Request создан:</b> <a href="${escapeHtml(pr.pull_request_url)}" target="_blank" rel="noopener noreferrer">Открыть на GitHub ↗</a></div>`);toast("Pull Request отправлен на проверку");
+          }catch(e){toast(e.message);prButton.disabled=false;prButton.textContent="Создать GitHub Pull Request";}
+        });
+      }
+      toast("Рабочий результат подготовлен · проверь перед отправкой");
+    }catch(e){$("opportunityWorkResult").innerHTML=`<div class="empty">${escapeHtml(e.message)}</div>`;}
+    finally{button.disabled=false;button.textContent=old;}
+  }
+  async function prepareApplication(sourceId,button){
+    const old=button.textContent; button.disabled=true; button.textContent="Составляю отклик…";
+    $("opportunityWorkResult").innerHTML='<div class="empty">TaskForge формирует черновик локально без нейросети. Авточерновики создаются только при наличии признаков оплаты.</div>';
+    try{
+      const r=await api(`/api/opportunities/${encodeURIComponent(sourceId)}/application-draft`,{method:"POST",body:JSON.stringify({})});
+      const a=r.application||{};
+      const list=(v)=>Array.isArray(v)&&v.length?v.map(x=>`<li>${escapeHtml(typeof x==="string"?x:JSON.stringify(x))}</li>`).join(""):'<li>Нет</li>';
+      const answers=Array.isArray(a.screening_answers)?a.screening_answers.map(x=>`<div class="task"><b>${escapeHtml(x.question||"Вопрос")}</b><p>${escapeHtml(x.draft_answer||"")}</p></div>`).join(""):'<div class="subtle">Нет подготовленных ответов.</div>';
+      $("opportunityWorkResult").innerHTML=`<div class="task"><div class="task-main"><b>Черновик отклика · ${escapeHtml(a.fit_score??"—")}/100 соответствие</b><p>${escapeHtml(a.fit_reason||"")}</p><b>Сопроводительное письмо</b><pre style="white-space:pre-wrap;overflow-wrap:anywhere">${escapeHtml(a.cover_letter||"")}</pre><b>Пункты для резюме</b><ul>${list(a.resume_bullets)}</ul><b>Ответы на вопросы</b>${answers}<b>Чего не хватает</b><ul>${list(a.missing_information)}</ul><b>Риски и проверка</b><ul>${list(a.risk_flags)}</ul><b>Следующие шаги</b><ol>${list(a.next_steps)}</ol><div class="notice">Черновик сохранён. Он не отправлен работодателю. Проверь факты и условия площадки самостоятельно.</div><button class="btn secondary" style="margin-top:8px" id="copyApplicationDraft">Скопировать письмо</button></div></div>`;
+      $("copyApplicationDraft").addEventListener("click",()=>{const t=a.cover_letter||"";if(navigator.clipboard?.writeText)navigator.clipboard.writeText(t).then(()=>toast("Письмо скопировано")).catch(()=>toast("Не удалось скопировать"));else toast("Копирование недоступно в этом браузере");});
+      toast("Отклик подготовлен и сохранён");
+    }catch(e){$("opportunityWorkResult").innerHTML=`<div class="empty">${escapeHtml(e.message)}</div>`;}
+    finally{button.disabled=false;button.textContent=old;}
+  }
+  async function loadApplicationDrafts(){
+    const el=$("applicationDrafts");if(!el)return;
+    try{const r=await api("/api/applications?limit=30");const items=r.items||[];
+      if(!items.length){el.innerHTML='<div class="empty">Черновиков пока нет. Подготовь отклик для подходящей вакансии или гранта.</div>';return;}
+      el.innerHTML=items.map(x=>`<div class="task"><div class="task-main"><b>${escapeHtml(x.title||"Отклик")}</b><small>${escapeHtml(x.source||"")} · ${escapeHtml(x.reward_hint||"Условия оплаты не указаны")} · ${time(x.created_at)}</small><small>Статус: ${escapeHtml(x.status||"awaiting_review")}</small><a href="${escapeHtml(x.url||"#")}" target="_blank" rel="noopener noreferrer">Открыть исходную возможность ↗</a></div></div>`).join("");
+    }catch(e){el.innerHTML=`<div class="empty">${escapeHtml(e.message)}</div>`;}
+  }
+  async function loadOperatorProfile(){
+    try{const r=await api("/api/operator/profile");const p=r.profile||{};for(const k of ["display_name","skills","experience","portfolio","languages","availability","location","rate"]){const el=$("profile_"+k);if(el)el.value=p[k]||"";}}
+    catch(e){console.warn("profile load",e.message);}
+  }
+  async function loadEarningsLedger(){
+    try{const r=await api("/api/earnings");const items=r.items||[];const el=$("earningsLedger");if(!el)return;
+      if(!items.length){el.innerHTML='<div class="empty">Внешние поступления пока не добавлены. Баланс Agrenting проверяется отдельно.</div>';return;}
+      el.innerHTML=items.map(x=>`<div class="task"><div class="task-main"><b>${escapeHtml(x.source)} · ${escapeHtml(x.amount)} ${escapeHtml(x.currency)}</b><small>${escapeHtml(x.description||x.external_ref||"Без описания")} · ${time(x.created_at)}</small><small>Статус: ${x.status==="operator_confirmed"?"Отмечено владельцем":(x.status==="awaiting_platform_payout"?"Ожидает расчёта платформы · не выплата":"Ожидает подтверждения владельцем")}</small>${x.status==="pending_confirmation"?`<button class="btn secondary" style="margin-top:7px" data-confirm-earning="${x.id}">Подтвердить поступление</button>`:""}</div></div>`).join("");
+      el.querySelectorAll("[data-confirm-earning]").forEach(b=>b.addEventListener("click",async()=>{if(!confirm("Подтверждаешь, что эти деньги действительно поступили?"))return;b.disabled=true;try{await api(`/api/earnings/${b.dataset.confirmEarning}/confirm`,{method:"POST",body:JSON.stringify({})});toast("Поступление отмечено подтверждённым владельцем");loadEarningsLedger();}catch(e){toast(e.message);b.disabled=false;}}));
+    }catch(e){if($("earningsLedger"))$("earningsLedger").textContent=e.message;}
+  }
+  async function saveOperatorProfile(){
+    const keys=["display_name","skills","experience","portfolio","languages","availability","location","rate"];const profile={};for(const k of keys)profile[k]=$("profile_"+k)?.value||"";
+    const b=$("saveProfileBtn");b.disabled=true;b.textContent="Сохраняю…";
+    try{await api("/api/operator/profile",{method:"POST",body:JSON.stringify(profile)});toast("Профиль сохранён в зашифрованном виде");}
+    catch(e){toast(e.message);}finally{b.disabled=false;b.textContent="Сохранить профиль исполнителя";}
+  }
+  async function addEarning(){
+    const source=$("earningSource").value.trim(),amount=$("earningAmount").value.trim();if(!source||!amount){toast("Укажи источник и сумму");return;}
+    const b=$("addEarningBtn");b.disabled=true;
+    try{await api("/api/earnings",{method:"POST",body:JSON.stringify({source,amount,currency:$("earningCurrency").value.trim()||"USD",external_ref:$("earningRef").value.trim(),description:$("earningDescription").value.trim(),evidence:$("earningEvidence").value.trim()})});$("earningAmount").value="";$("earningDescription").value="";toast("Запись добавлена в ожидание подтверждения");loadEarningsLedger();}
+    catch(e){toast(e.message);}finally{b.disabled=false;}
+  }
+
   async function refresh(){
     document.body.classList.add("loading");
-    try{const data=await api("/api/dashboard");render(data);const tasks=await api("/api/hirings?limit=60");renderTasks(tasks.items,"allTasks");}
+    try{const data=await api("/api/dashboard");render(data);const tasks=await api("/api/hirings?limit=60");renderTasks(tasks.items,"allTasks");loadOperatorProfile();loadEarningsLedger();loadApplicationDrafts();loadPlatformJobs();}
     catch(e){toast(e.message); if(!initData) $("heroStatus").innerHTML='<span>Откройте через Telegram</span>';}
     finally{document.body.classList.remove("loading");}
   }
@@ -306,7 +572,7 @@
     document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id==="page-"+name));
     document.querySelectorAll(".nav-btn").forEach(x=>x.classList.toggle("active",x.dataset.page===name));
     if(name==="tasks") api("/api/hirings?limit=60").then(x=>renderTasks(x.items,"allTasks")).catch(e=>toast(e.message));
-    if(name==="market") loadMarketTasks();
+    if(name==="market") { loadMarketTasks(); loadOpportunities(); loadPlatformJobs(); }
   }
   document.querySelectorAll(".nav-btn").forEach(x=>x.addEventListener("click",()=>showPage(x.dataset.page)));
   $("workerToggle").addEventListener("click",async()=>{
@@ -345,7 +611,7 @@
       }
       await refresh();
     }catch(e){toast(e.message);if($("agrRegistrationStatus")) $("agrRegistrationStatus").textContent="Ошибка";}
-    finally{busy.register=false;$("connectBtn").disabled=false;$("connectBtn").textContent="Зарегистрировать AI-исполнителя";}
+    finally{busy.register=false;$("connectBtn").disabled=false;$("connectBtn").textContent="Зарегистрировать TaskForge исполнителя";}
   });
   $("verifyProviderBtn").addEventListener("click",async()=>{
     $("verifyProviderBtn").disabled=true;$("verifyProviderBtn").textContent="Проверяем…";
@@ -363,19 +629,38 @@
     }catch(e){toast(e.message);}
     finally{$("reconcileBtn").disabled=false;$("reconcileBtn").textContent="Проверить незавершённую регистрацию";}
   });
-  $("connectAiBtn").addEventListener("click",async()=>{
-    const key=$("openaiKey").value.trim();
-    if(!key){toast("Вставьте OpenAI API-ключ");return;}
-    $("connectAiBtn").textContent="Проверяем ключ…";
-    try{await api("/api/connection/ai",{method:"POST",body:JSON.stringify({api_key:key})});$("openaiKey").value="";toast("AI-движок подключён");await refresh();}
-    catch(e){toast(e.message);}
-    finally{$("connectAiBtn").textContent="Подключить AI-движок";}
+  $("connectGithubBtn").addEventListener("click",async()=>{
+    const token=$("githubToken").value.trim();
+    if(!token){toast("Вставь GitHub token");return;}
+    const b=$("connectGithubBtn");b.disabled=true;b.textContent="Проверяем GitHub…";
+    try{const r=await api("/api/connection/github",{method:"POST",body:JSON.stringify({token})});$("githubToken").value="";toast(`GitHub подключён · @${r.login}`);await refresh();}
+    catch(e){toast(e.message);}finally{b.disabled=false;b.textContent="Подключить GitHub";}
+  });
+  async function connectAgentMarketplace(source){
+    const field=$(source+"Key"), button=$(source==="taskforce"?"connectTaskforceBtn":"connectMoltjobsBtn");
+    const key=field.value.trim(); if(!key){toast("Вставь API-ключ площадки");return;}
+    button.disabled=true;button.textContent="Проверяем ключ…";
+    try{await api("/api/platforms/connect",{method:"POST",body:JSON.stringify({source,api_key:key})});field.value="";toast(source==="taskforce"?"TaskForce подключён":"MoltJobs подключён");await refresh();await loadPlatformJobs();}
+    catch(e){toast(e.message);}finally{button.disabled=false;button.textContent=source==="taskforce"?"Проверить и подключить TaskForce":"Проверить и подключить MoltJobs";}
+  }
+  $("connectTaskforceBtn").addEventListener("click",()=>connectAgentMarketplace("taskforce"));
+  $("connectMoltjobsBtn").addEventListener("click",()=>connectAgentMarketplace("moltjobs"));
+  $("platformScanBtn").addEventListener("click",async()=>{
+    const b=$("platformScanBtn");b.disabled=true;b.textContent="Ищем открытые задания…";
+    try{const r=await api("/api/platforms/scan",{method:"POST",body:JSON.stringify({})});toast(`Проверка завершена · новых заданий: ${r.new}`);await loadPlatformJobs();await refresh();}
+    catch(e){toast(e.message);}finally{b.disabled=false;b.textContent="Проверить TaskForce и MoltJobs сейчас";}
   });
   $("scanBtn").addEventListener("click",async()=>{
     $("scanBtn").textContent="Проверяем очередь…";
     try{const r=await api("/api/market/scan",{method:"POST",body:JSON.stringify({})});toast(`Проверка завершена · обработано: ${r.processed}`);await refresh();await loadMarketTasks();}
     catch(e){toast(e.message);}
     finally{$("scanBtn").textContent="Проверить задания сейчас";}
+  });
+  $("opportunityScanBtn").addEventListener("click",async()=>{
+    const b=$("opportunityScanBtn"); b.disabled=true; b.textContent="Ищем вакансии и bounty…";
+    try{const r=await api("/api/opportunities/scan",{method:"POST",body:JSON.stringify({})});toast(`Поиск завершён · новых лидов: ${r.new}`);await loadOpportunities();}
+    catch(e){toast(e.message);}
+    finally{b.disabled=false;b.textContent="Искать работу и оплачиваемые задачи";}
   });
   $("discoverBtn").addEventListener("click",async()=>{
     if(busy.discover)return;
@@ -440,7 +725,26 @@
     try{const r=await fetch(API_BASE+"/health").then(x=>x.json());toast(r.ok?"Сервер отвечает":"Сервер недоступен");}
     catch(e){toast("Не удалось связаться с сервером");}
   });
+  $("payoutBtn").addEventListener("click", async()=>{
+    if(busy.payout) return;
+    const amount=$("payoutAmount").value.trim();
+    const destination_type=$("payoutNetwork").value;
+    const wallet_address=$("payoutAddress").value.trim();
+    if(!amount || !wallet_address){toast("Укажите сумму и адрес кошелька");return;}
+    if(!confirm("Отправить запрос криптовыплаты? Средства будут зарезервированы Agrenting и выплата пройдёт проверку.")) return;
+    busy.payout=true; $("payoutBtn").disabled=true; $("payoutBtn").textContent="Отправляем запрос…";
+    try{
+      const result=await api("/api/payouts",{method:"POST",body:JSON.stringify({amount,destination_type,wallet_address})});
+      toast(`Запрос принят · ${result.status}`);
+      $("payoutAddress").value="";
+      await refresh();
+    }catch(e){toast(e.message);}
+    finally{busy.payout=false;$("payoutBtn").disabled=false;$("payoutBtn").textContent="Запросить вывод";}
+  });
+  $("saveProfileBtn")?.addEventListener("click",saveOperatorProfile);
+  $("addEarningBtn")?.addEventListener("click",addEarning);
   refresh();
+  startLiveLogs();
   setInterval(refresh,30000);
   window.showPage=showPage;
 })();
