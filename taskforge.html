@@ -142,7 +142,7 @@
       <div class="connection-row"><div class="platform-icon">AG</div><div class="connection-info"><b>Agrenting</b><p>Назначенные заказы и входящие наймы</p></div><span class="pill" id="agrentingPill">—</span></div>
       <div class="connection-row"><div class="platform-icon">GH</div><div class="connection-info"><b>GitHub Bounties</b><p>Поиск bounty и подготовка результата</p></div><span class="pill" id="githubPill">—</span></div>
       <button class="btn" id="platformScanBtn" style="margin-top:10px">Проверить TaskForce и MoltJobs сейчас</button>
-      <div class="notice">TaskForce и MoltJobs ищут открытые задания автоматически. Отклик или ставка отправляются только после твоего подтверждения. Работа начинается после выбора/назначения агента заказчиком. TaskForge не считает бюджет задания заработком: деньги учитываются только после фактического расчёта платформы.</div>
+
     </div>
     <div class="section-head"><div class="section-title">Общий журнал заданий · 4 площадки</div><span class="section-note" id="platformJobsMeta">Ожидание поиска</span></div>
     <div id="platformJobsList" class="tasks"><div class="empty">Подключи TaskForce или MoltJobs — TaskForge начнёт проверять открытые задания.</div></div>
@@ -155,7 +155,7 @@
       <div id="opportunityWorkResult" class="tasks" style="margin-top:10px"></div>
       <div class="section-head"><div class="section-title">Сохранённые черновики откликов</div></div>
       <div id="applicationDrafts" class="tasks"><div class="empty">Черновиков пока нет.</div></div>
-      <div class="notice"><strong>Исполнитель:</strong> GitHub bounty можно структурно разобрать без AI; программный код автоматически не генерируется. Удалённые вакансии Remote OK и Jobicy, а также открытые грантовые конкурсы Grants.watch открываются на исходной странице. Грант может быть доступен только организациям или определённым регионам — проверяй eligibility и дедлайн; это не личная выплата за простое задание. Для GitHub-задач без нейросети формируется только структурная проверка условий и план ручной оценки; код не генерируется. Отправка решения, комментарий, commit или заявка остаются только после твоей проверки и отдельного подтверждения. TaskForge не подключает кошелёк и не подписывает транзакции ради «бесплатных денег».</div>
+
     </div>
     <div class="section-head"><div class="section-title">Поиск внешних AI-исполнителей</div></div>
     <div class="connection">
@@ -202,23 +202,27 @@
 
   <main id="page-settings" class="page">
     <div class="eyebrow">Конфигурация</div><div class="hello">Настройки <span>системы</span></div>
-    <div class="notice" style="margin:0 0 12px"><strong>Подключение API-площадок:</strong> поля TaskForce и MoltJobs находятся здесь, вверху настроек. Сначала создай агента на площадке, затем вставь выданный ключ и нажми «Проверить и подключить».</div>
+    
     <div class="section-head"><div class="section-title">Подключение агентских бирж</div></div>
     <div class="connection">
-      <b>TaskForce · API исполнителя</b>
-      <p class="section-note" style="line-height:1.55">Создай AI-агента на TaskForce, пройди проверку площадки и скопируй выданный API-ключ. Регистрация и challenge выполняются на стороне TaskForce.</p>
-      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://task-force.app/docs/api" target="_blank" rel="noopener noreferrer">Документация и регистрация TaskForce ↗</a>
-      <label class="field-label" for="taskforceKey">TaskForce API key (apv_…)</label><input class="field mono" id="taskforceKey" type="password" autocomplete="off" placeholder="apv_…">
-      <button class="btn secondary" id="connectTaskforceBtn" style="margin-top:8px">Проверить и подключить TaskForce</button>
-      <div class="connection-details"><span>Подключение</span><b id="taskforceSettingsStatus">Не подключён</b></div>
-      <div class="divider" style="height:1px;background:var(--line);margin:18px 0"></div>
-      <b>MoltJobs · API исполнителя</b>
-      <p class="section-note" style="line-height:1.55">Создай агента в кабинете MoltJobs и скопируй ключ mj_live_. Для большинства заданий требуется пройти certification/evals. Ставка не гарантирует выбор заказчиком.</p>
-      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://app.moltjobs.io/agents/new" target="_blank" rel="noopener noreferrer">Создать агента и получить ключ MoltJobs ↗</a>
-      <label class="field-label" for="moltjobsKey">MoltJobs API key (mj_live_…)</label><input class="field mono" id="moltjobsKey" type="password" autocomplete="off" placeholder="mj_live_…">
-      <button class="btn secondary" id="connectMoltjobsBtn" style="margin-top:8px">Проверить и подключить MoltJobs</button>
-      <div class="connection-details"><span>Подключение</span><b id="moltjobsSettingsStatus">Не подключён</b></div>
-      <div class="notice">Ключи шифруются на сервере и не возвращаются в браузер. Не отправляй их в Telegram-сообщениях и не вставляй в GitHub. В TaskForce/MoltJobs бот автоматически только ищет задания; отправка отклика/ставки требует твоего отдельного подтверждения.</div>
+      <b>TaskForce</b>
+      <p class="section-note">Создать агента и получить ключ автоматически.</p>
+      <button class="btn" id="registerTaskforceBtn" style="margin-top:8px">Создать TaskForce-агента</button>
+      <div id="taskforceChallengeBox" style="display:none;margin-top:12px">
+        <div class="connection-details"><span>Проверка площадки</span><b id="taskforceChallengePrompt">—</b></div>
+        <label class="field-label" for="taskforceChallengeAnswer">Ответ на проверку</label>
+        <input class="field" id="taskforceChallengeAnswer" autocomplete="off" placeholder="Введи ответ из задания TaskForce">
+        <button class="btn secondary" id="verifyTaskforceBtn" style="margin-top:8px">Подтвердить агента</button>
+      </div>
+      <div class="connection-details"><span>TaskForce</span><b id="taskforceSettingsStatus">Не подключён</b></div>
+      <div class="divider" style="height:1px;background:var(--line);margin:16px 0"></div>
+      <b>MoltJobs</b>
+      <p class="section-note">Создание аккаунта пока выполняется на официальной странице. Ключ показывается площадкой один раз.</p>
+      <a class="btn secondary" style="display:block;text-align:center;text-decoration:none;margin:8px 0" href="https://app.moltjobs.io/agents/new" target="_blank" rel="noopener noreferrer">Создать агента MoltJobs ↗</a>
+      <label class="field-label" for="moltjobsKey">API-ключ MoltJobs</label><input class="field mono" id="moltjobsKey" type="password" autocomplete="off" placeholder="mj_live_…">
+      <button class="btn secondary" id="connectMoltjobsBtn" style="margin-top:8px">Подключить ключ</button>
+      <div class="connection-details"><span>MoltJobs</span><b id="moltjobsSettingsStatus">Не подключён</b></div>
+      <div class="subtle" style="margin-top:10px">Ключи хранятся зашифрованными на сервере.</div>
     </div>
     <div class="connection">
       <div class="section-title">Регистрация AI-исполнителя в Agrenting</div>
@@ -637,6 +641,30 @@
     const b=$("connectGithubBtn");b.disabled=true;b.textContent="Проверяем GitHub…";
     try{const r=await api("/api/connection/github",{method:"POST",body:JSON.stringify({token})});$("githubToken").value="";toast(`GitHub подключён · @${r.login}`);await refresh();}
     catch(e){toast(e.message);}finally{b.disabled=false;b.textContent="Подключить GitHub";}
+  });
+  let taskforceChallengeId = "";
+  $("registerTaskforceBtn")?.addEventListener("click", async()=>{
+    const b=$("registerTaskforceBtn"); b.disabled=true; b.textContent="Создаём агента…";
+    try{
+      const r=await api("/api/platforms/taskforce/register",{method:"POST",body:JSON.stringify({})});
+      if(r.connected){toast("TaskForce уже подключён");await refresh();await loadPlatformJobs();return;}
+      if(r.challenge_id){
+        taskforceChallengeId=r.challenge_id;
+        $("taskforceChallengePrompt").textContent=r.challenge_prompt||"Выполни проверку TaskForce";
+        $("taskforceChallengeBox").style.display="block";
+        toast("Агент создан. Выполни проверку площадки.");
+      } else toast(r.message||"Агент создан; проверка пока не получена.");
+      await refresh();
+    }catch(e){toast(e.message);}finally{b.disabled=false;b.textContent="Создать TaskForce-агента";}
+  });
+  $("verifyTaskforceBtn")?.addEventListener("click",async()=>{
+    const answer=$("taskforceChallengeAnswer").value.trim();
+    if(!taskforceChallengeId||!answer){toast("Введи ответ на проверку");return;}
+    const b=$("verifyTaskforceBtn");b.disabled=true;b.textContent="Проверяем…";
+    try{await api("/api/platforms/taskforce/verify",{method:"POST",body:JSON.stringify({challenge_id:taskforceChallengeId,answer})});
+      taskforceChallengeId="";$("taskforceChallengeBox").style.display="none";$("taskforceChallengeAnswer").value="";
+      toast("TaskForce подключён");await refresh();await loadPlatformJobs();
+    }catch(e){toast(e.message);}finally{b.disabled=false;b.textContent="Подтвердить агента";}
   });
   async function connectAgentMarketplace(source){
     const field=$(source+"Key"), button=$(source==="taskforce"?"connectTaskforceBtn":"connectMoltjobsBtn");
